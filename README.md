@@ -1,68 +1,100 @@
-# Modern RPN Keystroke Programming
+# Calculator Programming
 
-I write program suites for the [SwissMicros DM32](https://www.swissmicros.com/product/dm32), a modern calculator modelled after the legendary HP-32SII. Most of my repos are DM32 statefiles that turn a pocket RPN calculator into a specialised tool for finance, navigation, orbital mechanics, math exploration, transit operations, and more. I also tinker with RPN on the TI-84 Plus CE.
+I'm Eric James, a hobbyist programmer working with the SwissMicros DM32 and the Texas Instruments TI-84 Plus CE graphing calculator. My projects include RPN keystroke programs, a calculator application written in C, and TI-BASIC programs for practical calculations and experiments.
 
-![DM32](https://img.shields.io/badge/SwissMicros-DM32-1f6feb?style=flat-square)
-![RPN](https://img.shields.io/badge/Keystroke-RPN-555?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Assembly](https://img.shields.io/badge/Assembly-Z80%2FeZ80-6e4c13?style=flat-square)
+My interests range from transit operations and navigation to orbital mechanics, probability, and numerical exploration. I enjoy turning a calculation into a program that is useful on a handheld calculator, with documentation that explains the method, inputs, and results.
 
----
+This page is an index to those projects. Each repository contains its own files and documentation.
 
-## 🚀 Getting started with a DM32 statefile
+## SwissMicros DM32
 
-1. Download the `.d32` statefile from the repo you want.
-2. Connect your DM32 over USB and copy the file into the `STATE` folder.
-3. On the calculator, load it from the state file menu and the programs are ready to run.
+These projects are distributed as `.d32` statefiles for the DM32. They use RPN keystroke programming, with equations, SOLVE, Global registers, or calls between States where needed. The project documentation covers program labels, register use, operating instructions, and examples.
 
-Each repo's README documents its labels, inputs, and worked examples.
+### Finance, dates, and conversions
 
----
+| Project | Purpose |
+| --- | --- |
+| [finance32](https://github.com/jacober-calc/finance32) | Time value of money: solve for term, interest rate, present value, payment, or future value. Includes savings and percentage calculations. |
+| [datetime32](https://github.com/jacober-calc/datetime32) | Date arithmetic, days between dates, day of the week, and elapsed time. |
+| [conversion32](https://github.com/jacober-calc/conversion32) | Imperial, nautical, and astronomical length conversions, plus currency conversion using a stored exchange rate. |
+| [sportsbook32](https://github.com/jacober-calc/sportsbook32) | American and decimal odds, wager profit, and implied probabilities with the margin removed from a two-way market. |
 
-## 🧮 DM32 Program Suites
+### Navigation and space
 
-### 💰 Finance & Dates
-| Repo | What it does |
-|---|---|
-| [**finance32**](https://github.com/jacober-calc/finance32) | Time value of money — solve for any one of N, I, PV, PMT, or FV. |
-| [**datetime32**](https://github.com/jacober-calc/datetime32) | Date arithmetic that replicates and extends the HP-12C's date functions. |
-| [**sportsbook32**](https://github.com/jacober-calc/sportsbook32) | Two-way market odds: strips the bookmaker's margin to find fair probabilities. |
+| Project | Purpose |
+| --- | --- |
+| [navigation32](https://github.com/jacober-calc/navigation32) | Sunrise, sunset, solar position, vessel closest point of approach, and great-circle distance and initial course. |
+| [geodetics32](https://github.com/jacober-calc/geodetics32) | WGS 84 calculations for Earth's radius, parallels of latitude, rotational speed, and distance to the horizon. |
+| [orbitcalc32](https://github.com/jacober-calc/orbitcalc32) | Circular-orbit calculations from height, velocity, circumference, period, or revolutions per sidereal day, with stored Solar System constants. |
 
-### 🧭 Navigation, Earth & Space
-| Repo | What it does |
-|---|---|
-| [**navigation32**](https://github.com/jacober-calc/navigation32) | Celestial and marine navigation — sunrise/sunset, sun position, closest point of approach. |
-| [**geodetics32**](https://github.com/jacober-calc/geodetics32) | WGS 84 geodesy — Earth's radius, parallel circumference, rotational speed at latitude. |
-| [**orbitcalc32**](https://github.com/jacober-calc/orbitcalc32) | Circular orbits — from height, velocity, circumference, period, or revs per sidereal day. |
-| [**conversion32**](https://github.com/jacober-calc/conversion32) | One-key unit conversions between imperial, nautical, astronomical, and metric units. |
+### Mathematics and probability
 
-### 📐 Math & Probability
-| Repo | What it does |
-|---|---|
-| [**gaussian32**](https://github.com/jacober-calc/gaussian32) | Normal distribution and error function, adapted from the HP-15C Advanced Functions Handbook. |
-| [**logistic32**](https://github.com/jacober-calc/logistic32) | Explore the logistic map — iterate any growth rate and compute the Lyapunov exponent. |
-| [**collatz32**](https://github.com/jacober-calc/collatz32) | The 3n + 1 problem — step counts and peak values for any starting number. |
+| Project | Purpose |
+| --- | --- |
+| [gaussian32](https://github.com/jacober-calc/gaussian32) | Normal-distribution probabilities, error functions, and related conversions, adapted from the HP-15C Advanced Functions Handbook. |
+| [logistic32](https://github.com/jacober-calc/logistic32) | Logistic-map iteration and Lyapunov exponents for exploring fixed points, periodic behaviour, and chaos. |
+| [collatz32](https://github.com/jacober-calc/collatz32) | Collatz sequences, with step counts, peak values, and options to display or step through individual terms. |
 
-### 🚌 Transit & Operations
-| Repo | What it does |
-|---|---|
-| [**safedrive32**](https://github.com/jacober-calc/safedrive32) | Bus safety and route planning — braking, stopping distance, and reaction time. |
-| [**layover32**](https://github.com/jacober-calc/layover32) | Scores scheduled layovers and runs Monte Carlo simulations on their reliability. |
-| [**clearance32**](https://github.com/jacober-calc/clearance32) | Mine countermeasures planning — passes needed to reach a target clearance confidence. |
+### Transit and planning
 
-### ♟️ Games
-| Repo | What it does |
-|---|---|
-| [**freechess32**](https://github.com/jacober-calc/freechess32) | Chess960 / Freestyle Chess starting positions from Scharnagl numbers 0–959. |
+| Project | Purpose |
+| --- | --- |
+| [safedrive32](https://github.com/jacober-calc/safedrive32) | Braking and stopping-distance models, rear-overhang kickout, route fleet requirements, and passenger-load weight. |
+| [layover32](https://github.com/jacober-calc/layover32) | A custom layover scoring model and Monte Carlo simulation using recorded lateness data to estimate the break received in practice. |
+| [clearance32](https://github.com/jacober-calc/clearance32) | An educational mine-clearance probability model covering repeated passes, expected encounters, and residual risk. |
 
----
+### Chess
 
-## 📟 TI-84 Plus CE
+| Project | Purpose |
+| --- | --- |
+| [freechess32](https://github.com/jacober-calc/freechess32) | Chess960 starting positions, generated randomly or selected by Scharnagl number from 0 to 959. |
 
-| Repo | What it does |
-|---|---|
-| [**rpnce**](https://github.com/jacober-calc/rpnce) | An RPN calculator program for the TI-84 Plus CE, written in C. |
-| [**rpn84pce**](https://github.com/jacober-calc/rpn84pce) | TI-84 Plus CE port of [bxparks/rpn83p](https://github.com/bxparks/rpn83p) (fork). |
+### Loading a DM32 project
 
----
+1. Open the project's repository and read its installation and operating instructions.
+2. Download the `.d32` file and copy it to the calculator's `/STATE` folder over USB.
+3. Load the State on the calculator, then follow the project's setup instructions before running its programs.
+
+Some projects require initialization, particular settings, or other statefiles. In particular, **navigation32** requires the DATETIME and CONVERSION statefiles, with their filenames unchanged. Load NAVIGATION through the Available States list and accept the dependency prompt, as described in its README.
+
+Some program listings can also be entered manually on an HP-32SII. Compatibility and memory requirements are documented per project; the `.d32` files themselves are for the DM32.
+
+## Texas Instruments TI-84 Plus CE
+
+### rpnCE
+
+[rpnCE](https://github.com/jacober-calc/rpnCE) is an HP-style RPN calculator application written in C for the TI-84 Plus CE. It has a four-level stack, optionally extended to twelve levels, storage registers, and a menu-based interface with a dot-matrix display style.
+
+Its functions include scientific calculations, statistics and curve fitting, time value of money, unit conversions, base arithmetic and bit operations, and date and time calculations. The stack, registers, and settings are saved between sessions.
+
+The repository provides a [user guide](https://github.com/jacober-calc/rpnCE/blob/main/docs/USER_GUIDE.md), worked keystroke examples, source code, and tests. See its [installation instructions](https://github.com/jacober-calc/rpnCE#installing) for the required program, resource file, libraries, and launch method for your calculator's OS.
+
+### basicCE
+
+[basicCE](https://github.com/jacober-calc/basicCE) preserves 13 of my TI-BASIC programs, with the original calculator files, documentation, and screenshots alongside individual usage guides.
+
+| Program | Purpose |
+| --- | --- |
+| [GDist CE](https://github.com/jacober-calc/basicCE/tree/main/programs/gdist) | Deceleration, stopping time, and g-force from speed and stopping distance. |
+| [GForce CE](https://github.com/jacober-calc/basicCE/tree/main/programs/gforce) | Deceleration, stopping distance, and stopping time from speed and g-force. |
+| [GTime CE](https://github.com/jacober-calc/basicCE/tree/main/programs/gtime) | Deceleration, stopping distance, and g-force from speed and stopping time. |
+| [Stopping Distance CE](https://github.com/jacober-calc/basicCE/tree/main/programs/stopping-distance) | Reaction, braking, and total stopping distances from speed and road conditions. |
+| [BusPlan CE](https://github.com/jacober-calc/basicCE/tree/main/programs/busplan) | Route fleet requirements from round-trip time, layover percentage, and headway. |
+| [Overhang CE](https://github.com/jacober-calc/basicCE/tree/main/programs/overhang) | Rear-overhang kickout during a turn. |
+| [CPA CE](https://github.com/jacober-calc/basicCE/tree/main/programs/cpa) | Closest point of approach between vessels on constant courses at constant speeds. |
+| [Hull Speed CE](https://github.com/jacober-calc/basicCE/tree/main/programs/hull-speed) | Theoretical hull speed from vessel length. |
+| [Delta-V CE](https://github.com/jacober-calc/basicCE/tree/main/programs/delta-v) | The ideal rocket equation using initial mass, final mass, and exhaust velocity. |
+| [Orbit CE](https://github.com/jacober-calc/basicCE/tree/main/programs/orbit) | Circular orbits around preset or custom celestial bodies. |
+| [HAMRadio CE](https://github.com/jacober-calc/basicCE/tree/main/programs/hamradio) | Frequency, wavelength, photon energy, and radio-band classification. |
+| [Hours CE](https://github.com/jacober-calc/basicCE/tree/main/programs/hours) | Hours worked and pay from start and end times. |
+| [SornaOS CE](https://github.com/jacober-calc/basicCE/tree/main/programs/sornaos) | A fictional field-terminal simulation with menus, messages, and dinosaur data. |
+
+Read the individual program guide for units, calculator settings, and assumptions. Transfer its `.8xp` file using TI Connect CE, then run it from the calculator's PRGM menu. The archive preserves the original releases; its README records the preservation work and testing status.
+
+### rpn84pce
+
+[rpn84pce](https://github.com/jacober-calc/rpn84pce) is an independently maintained TI-84 Plus CE port of [bxparks/rpn83p](https://github.com/bxparks/rpn83p). The original application and design are by bxparks. See the port's repository for its documentation and compatibility details.
+
+## Questions and feedback
+
+Please open an issue in the relevant project repository for bugs, unclear instructions, or suggestions. For a calculation problem, include the inputs, units, expected result, actual result, and calculator model. For installation or execution problems, include the program version and calculator OS or firmware version as well.
