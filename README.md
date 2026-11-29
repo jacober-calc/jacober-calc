@@ -19,22 +19,43 @@
 
 I'm a hobbyist who enjoys programming calculators. Most of what I make is RPN keystroke programs for the SwissMicros DM32, along with a few things for the TI-84 Plus CE. I usually start with a calculation I find interesting, often about transit, navigation, orbits or probability, and turn it into something I can run on a handheld. Each project comes with notes on how it works.
 
-<p>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/TI--BASIC-CC0000?style=for-the-badge&logo=texasinstruments&logoColor=white" alt="TI-BASIC" />
-  <img src="https://img.shields.io/badge/eZ80%20%2F%20Z80%20Assembly-5C5C5C?style=for-the-badge" alt="eZ80 / Z80 Assembly" />
-  <img src="https://img.shields.io/badge/RPN%20Keystroke-F28C28?style=for-the-badge" alt="RPN keystroke programming" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/SwissMicros-DM32-1F1F1F?style=flat-square" alt="SwissMicros DM32" />
-  <img src="https://img.shields.io/badge/SwissMicros-DMCP5-1F1F1F?style=flat-square" alt="SwissMicros DMCP5" />
-  <img src="https://img.shields.io/badge/Texas%20Instruments-TI--84%20Plus%20CE-CC0000?style=flat-square" alt="TI-84 Plus CE" />
-  <img src="https://img.shields.io/badge/Compatible-HP--32SII-4A90D9?style=flat-square" alt="HP-32SII compatible listings" />
-</p>
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+      <img src="https://img.shields.io/badge/TI--BASIC-CC0000?style=for-the-badge" alt="TI-BASIC" />
+      <img src="https://img.shields.io/badge/RPN%20Keystroke-F28C28?style=for-the-badge" alt="RPN keystroke programming" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Calculators</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/SwissMicros%20DM32-1F1F1F?style=for-the-badge" alt="SwissMicros DM32" />
+      <img src="https://img.shields.io/badge/SwissMicros%20DMCP5-1F1F1F?style=for-the-badge" alt="SwissMicros DMCP5" />
+      <img src="https://img.shields.io/badge/TI--84%20Plus%20CE-CC0000?style=for-the-badge" alt="TI-84 Plus CE" />
+      <img src="https://img.shields.io/badge/HP--32SII%20compatible-4A90D9?style=for-the-badge" alt="HP-32SII compatible listings" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge" alt="Visual Studio Code" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+      <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge" alt="ChatGPT" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Platforms</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+      <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -140,18 +161,13 @@ Each project is a `.d32` statefile. Copy it to the calculator's `/STATE` folder 
 
 <!-- LOC:START: non-blank lines I wrote, excluding generated files, build tools, data-only statefiles, and the rpn84pce port -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Lines%20of%20code-~15.6k-F28C28?style=flat-square" alt="About 15,600 lines of code" />
-  <img src="https://img.shields.io/badge/DM32-2%2C032%20steps-1F1F1F?style=flat-square" alt="2,032 DM32 program steps" />
-  <img src="https://img.shields.io/badge/TI--84%20Plus%20CE-13%2C562%20lines-CC0000?style=flat-square" alt="13,562 TI-84 Plus CE lines" />
+  <img src="https://img.shields.io/badge/Lines%20of%20code-~15.6k-F28C28?style=flat-square" alt="About 15,600 lines of code in total" />
 </p>
-
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'pie1':'#4A90D9','pie2':'#F28C28','pie3':'#CC0000','pieTitleTextColor':'#8B949E','pieLegendTextColor':'#8B949E','pieSectionTextColor':'#FFFFFF','pieStrokeColor':'#0D1117','pieOuterStrokeColor':'#8B949E'}}}%%
-pie showData title Lines of code by device
-  "TI-84 Plus CE · C (rpnCE)" : 12450
-  "DM32 · RPN keystrokes" : 2032
-  "TI-84 Plus CE · TI-BASIC" : 1112
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/DM32%20%C2%B7%20RPN-2%2C032%20steps-1F1F1F?style=flat-square" alt="DM32 RPN: 2,032 program steps" />
+  <img src="https://img.shields.io/badge/TI--84%20Plus%20CE%20%C2%B7%20C-12%2C450%20lines-00599C?style=flat-square" alt="TI-84 Plus CE C: 12,450 lines" />
+  <img src="https://img.shields.io/badge/TI--84%20Plus%20CE%20%C2%B7%20TI--BASIC-1%2C112%20lines-CC0000?style=flat-square" alt="TI-84 Plus CE TI-BASIC: 1,112 lines" />
+</p>
 
 <sub>Counts lines I've written: DM32 program steps and equations, rpnCE's C source and tests, and decoded TI-BASIC. Leaves out generated files, build tools, recorded data, and the rpn84pce port. Updated November 2026.</sub>
 <!-- LOC:END -->
