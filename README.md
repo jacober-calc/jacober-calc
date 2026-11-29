@@ -31,12 +31,12 @@ I'm a hobbyist who enjoys programming calculators. Most of what I make is RPN ke
     </td>
   </tr>
   <tr>
-    <td><b>Calculators</b></td>
+    <td><b>Platforms</b></td>
     <td>
-      <img src="https://img.shields.io/badge/SwissMicros%20DM32-1F1F1F?style=for-the-badge" alt="SwissMicros DM32" />
-      <img src="https://img.shields.io/badge/SwissMicros%20DMCP5-1F1F1F?style=for-the-badge" alt="SwissMicros DMCP5" />
+      <img src="https://img.shields.io/badge/SwissMicros%20DM32-1F1F1F?style=for-the-badge" alt="SwissMicros DMCP5" />
+      <img src="https://img.shields.io/badge/SwissMicros%20DMCP5-1F1F1F?style=for-the-badge" alt="SwissMicros DM32" />
       <img src="https://img.shields.io/badge/TI--84%20Plus%20CE-CC0000?style=for-the-badge" alt="TI-84 Plus CE" />
-      <img src="https://img.shields.io/badge/HP--32SII%20compatible-4A90D9?style=for-the-badge" alt="HP-32SII compatible listings" />
+      <img src="https://img.shields.io/badge/HP--32SII%20compatible-4A90D9?style=for-the-badge" alt="HP-32SII" />
     </td>
   </tr>
   <tr>
@@ -49,12 +49,6 @@ I'm a hobbyist who enjoys programming calculators. Most of what I make is RPN ke
     </td>
   </tr>
   <tr>
-    <td><b>Platforms</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-      <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS" />
-    </td>
-  </tr>
 </table>
 
 ---
