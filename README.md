@@ -47,24 +47,24 @@ I'm a hobbyist who enjoys programming calculators. Most of what I make is RPN ke
       <img src="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=rpnCE&hide_border=true&show_owner=false&bg_color=ffffff&title_color=D9730D&icon_color=D9730D&text_color=24292f" alt="rpnCE" />
     </picture>
   </a>
-  <a href="https://github.com/jacober-calc/basicCE">
+  <a href="https://github.com/jacober-calc/orbitcalc32">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=basicCE&hide_border=true&show_owner=false&bg_color=0d1117&title_color=F28C28&icon_color=F28C28&text_color=c9d1d9" />
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=basicCE&hide_border=true&show_owner=false&bg_color=ffffff&title_color=D9730D&icon_color=D9730D&text_color=24292f" alt="basicCE" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=orbitcalc32&hide_border=true&show_owner=false&bg_color=0d1117&title_color=F28C28&icon_color=F28C28&text_color=c9d1d9" />
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=orbitcalc32&hide_border=true&show_owner=false&bg_color=ffffff&title_color=D9730D&icon_color=D9730D&text_color=24292f" alt="orbitcalc32" />
     </picture>
   </a>
 </p>
 <p align="center">
-  <a href="https://github.com/jacober-calc/navigation32">
+  <a href="https://github.com/jacober-calc/datetime32">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=navigation32&hide_border=true&show_owner=false&bg_color=0d1117&title_color=F28C28&icon_color=F28C28&text_color=c9d1d9" />
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=navigation32&hide_border=true&show_owner=false&bg_color=ffffff&title_color=D9730D&icon_color=D9730D&text_color=24292f" alt="navigation32" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=datetime32&hide_border=true&show_owner=false&bg_color=0d1117&title_color=F28C28&icon_color=F28C28&text_color=c9d1d9" />
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=datetime32&hide_border=true&show_owner=false&bg_color=ffffff&title_color=D9730D&icon_color=D9730D&text_color=24292f" alt="datetime32" />
     </picture>
   </a>
-  <a href="https://github.com/jacober-calc/layover32">
+  <a href="https://github.com/jacober-calc/safedrive32">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=layover32&hide_border=true&show_owner=false&bg_color=0d1117&title_color=F28C28&icon_color=F28C28&text_color=c9d1d9" />
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=layover32&hide_border=true&show_owner=false&bg_color=ffffff&title_color=D9730D&icon_color=D9730D&text_color=24292f" alt="layover32" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=safedrive32&hide_border=true&show_owner=false&bg_color=0d1117&title_color=F28C28&icon_color=F28C28&text_color=c9d1d9" />
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=safedrive32&hide_border=true&show_owner=false&bg_color=ffffff&title_color=D9730D&icon_color=D9730D&text_color=24292f" alt="safedrive32" />
     </picture>
   </a>
 </p>
@@ -137,6 +137,24 @@ Each project is a `.d32` statefile. Copy it to the calculator's `/STATE` folder 
     <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jacober-calc&layout=compact&langs_count=5&hide_border=true&hide=rich%20text%20format,html,css,makefile,shell&custom_title=Languages&bg_color=ffffff&title_color=D9730D&icon_color=D9730D&text_color=24292f" alt="Top languages" />
   </picture>
 </p>
+
+<!-- LOC:START: non-blank lines I wrote, excluding generated files, build tools, data-only statefiles, and the rpn84pce port -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Lines%20of%20code-~15.6k-F28C28?style=flat-square" alt="About 15,600 lines of code" />
+  <img src="https://img.shields.io/badge/DM32-2%2C032%20steps-1F1F1F?style=flat-square" alt="2,032 DM32 program steps" />
+  <img src="https://img.shields.io/badge/TI--84%20Plus%20CE-13%2C562%20lines-CC0000?style=flat-square" alt="13,562 TI-84 Plus CE lines" />
+</p>
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'pie1':'#4A90D9','pie2':'#F28C28','pie3':'#CC0000','pieTitleTextColor':'#8B949E','pieLegendTextColor':'#8B949E','pieSectionTextColor':'#FFFFFF','pieStrokeColor':'#0D1117','pieOuterStrokeColor':'#8B949E'}}}%%
+pie showData title Lines of code by device
+  "TI-84 Plus CE · C (rpnCE)" : 12450
+  "DM32 · RPN keystrokes" : 2032
+  "TI-84 Plus CE · TI-BASIC" : 1112
+```
+
+<sub>Counts lines I've written: DM32 program steps and equations, rpnCE's C source and tests, and decoded TI-BASIC. Leaves out generated files, build tools, recorded data, and the rpn84pce port. Updated November 2026.</sub>
+<!-- LOC:END -->
 
 ---
 
