@@ -17,7 +17,7 @@
 
 ## About
 
-I'm a hobbyist who enjoys programming calculators. Most of what I make is RPN keystroke programs for the SwissMicros DM32, along with a few things for the TI-84 Plus CE. I usually start with a calculation I find interesting, often about transit, navigation, orbits or probability, and turn it into something I can run on a handheld. Each project comes with notes on how it works.
+I'm a hobbyist who enjoys programming calculators. Most of what I make is RPN keystroke programs for the SwissMicros DM32, along with a few things for the TI-84 Plus CE. I usually start with a calculation I find interesting and turn it into something I can run on a handheld. Each project comes with notes on how it works.
 
 <table>
   <tr>
@@ -53,7 +53,7 @@ I'm a hobbyist who enjoys programming calculators. Most of what I make is RPN ke
 
 ---
 
-## Projects
+## Significant Projects
 
 <p align="center">
   <a href="https://github.com/jacober-calc/rpnCE">
@@ -86,7 +86,7 @@ I'm a hobbyist who enjoys programming calculators. Most of what I make is RPN ke
 
 ### SwissMicros DM32
 
-Each project is a `.d32` statefile. Copy it to the calculator's `/STATE` folder over USB, load it, and follow the setup steps in its README. Many listings can also be keyed in by hand on an HP-32SII.
+Each is a `.d32` statefile. Copy it to the calculator's `/STATE` folder over USB, load it, and follow the setup steps in its README. Many listings can also be keyed in by hand on an HP-32SII.
 
 | Project | What it does |
 | --- | --- |
