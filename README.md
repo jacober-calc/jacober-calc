@@ -55,35 +55,6 @@ I'm a hobbyist who enjoys programming calculators. Most of what I make is RPN ke
 
 ## Significant Projects
 
-<p align="center">
-  <a href="https://github.com/jacober-calc/rpnCE">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=rpnCE&hide_border=true&show_owner=false&bg_color=0d1117&title_color=F28C28&icon_color=F28C28&text_color=c9d1d9" />
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=rpnCE&hide_border=true&show_owner=false&bg_color=ffffff&title_color=D9730D&icon_color=D9730D&text_color=24292f" alt="rpnCE" />
-    </picture>
-  </a>
-  <a href="https://github.com/jacober-calc/orbitcalc32">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=orbitcalc32&hide_border=true&show_owner=false&bg_color=0d1117&title_color=F28C28&icon_color=F28C28&text_color=c9d1d9" />
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=orbitcalc32&hide_border=true&show_owner=false&bg_color=ffffff&title_color=D9730D&icon_color=D9730D&text_color=24292f" alt="orbitcalc32" />
-    </picture>
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/jacober-calc/datetime32">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=datetime32&hide_border=true&show_owner=false&bg_color=0d1117&title_color=F28C28&icon_color=F28C28&text_color=c9d1d9" />
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=datetime32&hide_border=true&show_owner=false&bg_color=ffffff&title_color=D9730D&icon_color=D9730D&text_color=24292f" alt="datetime32" />
-    </picture>
-  </a>
-  <a href="https://github.com/jacober-calc/safedrive32">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=safedrive32&hide_border=true&show_owner=false&bg_color=0d1117&title_color=F28C28&icon_color=F28C28&text_color=c9d1d9" />
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=jacober-calc&repo=safedrive32&hide_border=true&show_owner=false&bg_color=ffffff&title_color=D9730D&icon_color=D9730D&text_color=24292f" alt="safedrive32" />
-    </picture>
-  </a>
-</p>
-
 ### SwissMicros DM32
 
 Each is a `.d32` statefile. Copy it to the calculator's `/STATE` folder over USB, load it, and follow the setup steps in its README. Many listings can also be keyed in by hand on an HP-32SII.
